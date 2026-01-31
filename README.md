@@ -34,3 +34,4 @@ npx serve .
 - `dither.js`: The core logic containing the dithering algorithm implementations.
 - `images/`: Directory containing source images for the application.
 
+
